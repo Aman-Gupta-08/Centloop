@@ -1,0 +1,24 @@
+{
+  "name": "centloop-backend",
+  "version": "1.0.0",
+  "description": "Centloop v1.0 standalone backend API (Express, WhatsApp Web, Gmail SMTP, Google Sheets)",
+  "main": "src/server.js",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "check": "node --check src/server.js && node --check src/services/sheets.js && node --check src/services/email.js && node --check src/services/whatsapp.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "googleapis": "^144.0.0",
+    "nodemailer": "^6.10.0",
+    "qrcode": "^1.5.4",
+    "whatsapp-web.js": "^1.26.0"
+  }
+}
